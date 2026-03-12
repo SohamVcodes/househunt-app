@@ -1,0 +1,12 @@
+{
+  "name": "househunt",
+  "version": "1.0.0",
+  "description": "HouseHunt - Full Stack Rental Property Application",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "seed": "cd server && node seed.js",
+    "build:client": "cd client && npm run build"
+  }
+}
